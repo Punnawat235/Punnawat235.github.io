@@ -1,5 +1,4 @@
-<img src="./profile.png" width="200" alt="Profile Picture">
-  
+![Profile](./profile.png)
 ## Name
 
 - Mr.Punnawat Leelahapun
