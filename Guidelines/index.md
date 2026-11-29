@@ -32,7 +32,7 @@
 
 Guidelines หมายถึง ชุดคำแนะนำเกี่ยวกับแนวปฏิบัติที่เหมาะสม ซึ่งกำหนดขึ้นสำหรับระบบหรือขั้นตอนการทำงานโดยเฉพาะ โดยเป็นแนวทางที่แนะนำให้ปฏิบัติตามอย่างยิ่ง แต่ไม่ได้เป็นข้อบังคับที่จำเป็นต้องปฏิบัติ
 
-**Source:** University of California – Systemwide IT Policy Glossary (หน้าที่ 17)
+**Source:** [University of California – IT Policy Glossary](https://security.ucop.edu/files/documents/policies/it-policy-glossary.pdf) (หน้าที่ 17) (หน้าที่ 17)
 
 ## 4. คำแปลด้วย GenAI (Generative AI)
 
@@ -63,6 +63,6 @@ Guidelines หมายถึง แนวทางปฏิบัติ ข้�
 ## 6. แหล่งอ้างอิง
 
 1. [ISC2 – CISSP Student Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
-2. University of California – Systemwide IT Policy Glossary (หน้าที่ 17)
+2. [University of California – IT Policy Glossary](https://security.ucop.edu/files/documents/policies/it-policy-glossary.pdf) (หน้าที่ 17) (หน้าที่ 17)
 3. ChatGPT – Generative AI
 4. Google Gemini – Generative AI
