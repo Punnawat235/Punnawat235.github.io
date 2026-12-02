@@ -1,3 +1,6 @@
+---
+permalink: /Guidelines/
+---
 ## Punnawat Leelahapun 6730200235
 
 # Guidelines
