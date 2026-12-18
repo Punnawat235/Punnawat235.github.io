@@ -11,7 +11,7 @@
 |:-:|---|---|
 | 👤 | [**Profile**](./Profile.md) | ประวัติส่วนตัวและช่องทางติดต่อ |
 | 🔐 | [**Guidelines**](./Guidelines.md) | แนวทาง |
-| 🕵️ | [**MerryChismas2027**](./Steg.md) | HPY2027 |
+| 🕵️ | [**MerryChismas2027**](./Steg.md) | HPNY2027 |
 
 ---
 
