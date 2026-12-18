@@ -1,40 +1,18 @@
+# [Punnawat Leelahapun](https://github.com/Punnawat235)
 
-# 👋 Hello, I'm Punnawat Leelahapun
+## Welcome to My Repository 👋
 
-![Profile](./profile.png)
+สวัสดีครับ ยินดีต้อนรับสู่พื้นที่เก็บ **ผลงานและข้อมูลส่วนตัว** ของผม
+เลือกหัวข้อที่สนใจจากรายการด้านล่างได้เลยครับ
 
-> 🎓 Computer Science Student at Kasetsart University, Sriracha Campus
+### 📁 หัวข้อทั้งหมด
 
----
-
-## 👨‍💻 About Me
-
-| Information | Details |
-|:---|:---|
-| **Full Name** | Mr. Punnawat Leelahapun |
-| **Nickname** | Qew |
-| **Major** | Computer Science |
-| **Class** | CS28 |
-| **University** | Kasetsart University |
-| **Campus** | Sriracha Campus |
+| | หัวข้อ | รายละเอียด |
+|:-:|---|---|
+| 👤 | [**Profile**](./Profile.md) | ประวัติส่วนตัวและช่องทางติดต่อ |
+| 🔐 | [**Guidelines**](./Guidelines.md) | แนวทาง |
+| 🕵️ | [**Steganography**](./Steg.md) | ผลงานซ่อนข้อมูลไว้ในไฟล์ภาพ |
 
 ---
 
-## 🚀 Education
-
-**Kasetsart University, Sriracha Campus**
-
-- Computer Science Student
-- Class of CS28
-
----
-
-## 💻 Interests
-
-- Programming
-- Computer Science
-- Technology
-
----
-
-## **Thank you for visiting my profile!** ✨
+<sub>© 2026–2027 Punnawat Leelahapun</sub>
