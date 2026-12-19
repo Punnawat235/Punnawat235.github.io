@@ -1,5 +1,3 @@
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/92519751-8f41-497f-9172-6d85ddba3bf7" /># [Punnawat Leelahapun](https://github.com/Punnawat235)
-
 ## Welcome to My Repository 👋
 
 สวัสดีครับ ยินดีต้อนรับสู่พื้นที่เก็บ **ผลงานและข้อมูลส่วนตัว** ของผม
