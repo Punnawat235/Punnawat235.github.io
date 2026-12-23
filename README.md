@@ -10,7 +10,7 @@
 | 👤 | [**Profile**](./Profile.md) | ประวัติส่วนตัวและช่องทางติดต่อ |
 | 🔐 | [**Guidelines**](./Guidelines.md) | แนวทาง |
 | 🕵️ | [**MerryChismas2027**](./Steg.md) | HPNY2027 |
-| 🛡️ | [**Integrity Checking**](https://punnawat235.github.io/integrity-checking) | ตรวจสอบความถูกต้องของข้อมูล |
+| 🛡️ | [**Integrity Checking**](./integrity-checking) | ตรวจสอบความถูกต้องของข้อมูล |
 ---
 
 <sub>© 2026–2027 Punnawat Leelahapun</sub>
