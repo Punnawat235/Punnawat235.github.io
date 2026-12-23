@@ -1,7 +1,7 @@
 
 # 👋 Hello, I'm Punnawat Leelahapun
 
-![Profile](./profile.png)
+![Profile](Profile.jpg)
 
 > 🎓 Computer Science Student at Kasetsart University, Sriracha Campus
 
