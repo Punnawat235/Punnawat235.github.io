@@ -20,6 +20,7 @@
 
 ---
 
+
 ## 🚀 Education
 
 **Kasetsart University, Sriracha Campus**
@@ -36,5 +37,19 @@
 - Technology
 
 ---
+## 🛠️ Skills & Technologies
 
+- Programming: Python, Java, C
+- Web Development: HTML, CSS, JavaScript
+- Tools: Git, GitHub, VS Code
+- Database: MySQL
+
+---
+
+## 📫 Contact
+
+- GitHub: [Punnawat235](https://github.com/Punnawat235)
+- Email: punnawat.le@ku.th
+
+---
 ## **Thank you for visiting my profile!** ✨
