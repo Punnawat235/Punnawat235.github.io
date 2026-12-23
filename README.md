@@ -7,10 +7,10 @@
 
 | | หัวข้อ | รายละเอียด |
 |:-:|---|---|
-| 👤 | [**Profile**](./Profile.md) | ประวัติส่วนตัวและช่องทางติดต่อ |
-| 🔐 | [**Guidelines**](./Guidelines.md) | แนวทาง |
-| 🕵️ | [**MerryChismas2027**](./Steg.md) | HPNY2027 |
-| 🛡️ | [**Integrity Checking**](./integrity-checking.md) | ตรวจสอบความถูกต้องของข้อมูล |
+| 👤 | [**Profile**](Profile.md) | ประวัติส่วนตัวและช่องทางติดต่อ |
+| 🔐 | [**Guidelines**](Guidelines.md) | แนวทาง |
+| 🕵️ | [**MerryChismas2027**](Steg.md) | HPNY2027 |
+| 🛡️ | [**Integrity Checking**](integrity-checking.md) | ตรวจสอบความถูกต้องของข้อมูล |
 ---
 
 <sub>© 2026–2027 Punnawat Leelahapun</sub>
