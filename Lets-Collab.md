@@ -86,4 +86,4 @@ who
 | ลำดับ | ชื่อ-นามสกุล | รหัสนักศึกษา | หน้า Let’s Collab |
 | ----- | ------------ | ------------ | ----------------- |
 | 1 | Punnawat Leelahapun | 6730200235 | [Let’s Collab](https://punnawat235.github.io/Lets-Collab) |
-| 2 | Banthita Chalerm | 6730200201 | [Let’s Collab](https://ใส่ชื่อ.github.io/Lets-Collab) |
+| 2 | Banthita Chalerm | 6730200201 | [Let’s Collab](https://banthitachal-dev.github.io/Lets-Collab) |
