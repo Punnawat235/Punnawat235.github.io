@@ -2,7 +2,7 @@
 
 ## สมาชิกกลุ่ม
 1. ปุณย์วัฒน์ ลีฬหะพันธุ์ 6730200235 [Parking Keycard](https://punnawat235.github.io/parking-keycard) | [Face Scan Access](https://Punnawat235.github.io/Face-Scan-Access) |
-2. บัณฑิตา เฉลิม 673200201 [Parking Keycard](https://banthitachal-dev.github.io/parking-keycard) | [Face Scan Access](https://Punnawat235.github.io/Face-Scan-Access) |
+2. บัณฑิตา เฉลิม 673200201 [Parking Keycard](https://banthitachal-dev.github.io/parking-keycard) | [Face Scan Access](https://banthitachal-dev.github.io/Face-Scan-Access) |
 
 ## รายละเอียด
 - **สถานที่พบ:** ทางเข้าหอพัก คอนโด และที่ทำงาน
